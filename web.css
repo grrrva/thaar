@@ -1,0 +1,5 @@
+/* Versione web: niente zoom/selezione su iOS, avviso orientamento */
+html,body{touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;overscroll-behavior:none}
+body{position:fixed;inset:0;padding-left:max(8px,env(safe-area-inset-left));padding-right:max(8px,env(safe-area-inset-right))}
+#rot{position:fixed;inset:0;z-index:99;background:#000;color:#ff0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:24px;font:16px "Press Start 2P",monospace;text-align:center}
+#rot div:first-child{font-size:64px;color:#0ff}

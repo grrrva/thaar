@@ -1,0 +1,8 @@
+/* Adattamento per l'app Android: orizzontale a schermo intero, compatibile con WebView vecchie (Chrome 69). */
+html,body{height:100%;overflow:hidden}
+body{flex-direction:row;justify-content:center;align-items:center;box-sizing:border-box;padding:8px;gap:0}
+.wrap{flex:none;width:100px}
+.full{top:0;left:0;right:0;bottom:0}
+body>p{display:none}
+.r{flex:none;display:flex;flex-direction:column;flex-wrap:wrap;justify-content:center;align-content:center;margin-left:12px;max-height:100%;gap:0}
+.r button{margin:5px;width:140px;min-height:56px;font-size:14px;padding:8px 4px}
