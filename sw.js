@@ -1,5 +1,5 @@
 // Cache per giocare offline. VERSION viene cambiata da make-web.ps1 a ogni build.
-const VERSION="thaar-20261129180512";
+const VERSION="thaar-20261130100735";
 const FILES=["./","index.html","android.css","android.js","music.js","web.css","web.js","PressStart2P-Regular.ttf","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(VERSION).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n!==VERSION).map(n=>caches.delete(n)))).then(()=>self.clients.claim()))});
